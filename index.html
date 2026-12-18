@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>أبـَو مـَهدي 🇮🇶 | @xr_2n</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+<style>
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Cairo', sans-serif;
+  }
+
+  body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #0b1120 0%, #1a1f35 50%, #0b1120 100%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 60px 20px;
+    color: #e2e8f0;
+    position: relative;
+    overflow-x: hidden;
+  }
+
+  body::before {
+    content: '';
+    position: fixed;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle at 25% 25%, rgba(56, 189, 248, 0.10), transparent 45%),
+                radial-gradient(circle at 75% 75%, rgba(168, 85, 247, 0.10), transparent 45%),
+                radial-gradient(circle at 50% 100%, rgba(212, 175, 55, 0.06), transparent 40%);
+    animation: floatBg 22s ease-in-out infinite;
+    z-index: 0;
+  }
+
+  @keyframes floatBg {
+    0%, 100% { transform: translate(0, 0) rotate(0deg); }
+    50% { transform: translate(2%, 2%) rotate(2deg); }
+  }
+
+  .container {
+    position: relative;
+    z-index: 1;
+    max-width: 880px;
+    width: 100%;
+    text-align: center;
+  }
+
+  /* ===== الصورة الشخصية بدون أي إطار أو تأثير ===== */
+  .profile-img {
+    width: 170px;
+    height: 170px;
+    margin: 0 auto 26px;
+    display: block;
+    object-fit: cover;
+    border-radius: 14px; /* يمكنك حذف هذا السطر إذا تريدها مربعة تماماً */
+    border: none;
+    outline: none;
+    box-shadow: none;
+  }
+
+  h1 {
+    font-size: 2.2em;
+    font-weight: 800;
+    background: linear-gradient(90deg, #38bdf8, #a855f7, #d4af37);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin-bottom: 10px;
+    letter-spacing: 0.5px;
+  }
+
+  .subtitle {
+    color: #94a3b8;
+    font-size: 1em;
+    margin-bottom: 48px;
+    font-weight: 300;
+  }
+
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+    gap: 22px;
+    margin-top: 10px;
+  }
+
+  .card {
+    background: rgba(30, 41, 59, 0.55);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(148, 163, 184, 0.15);
+    border-radius: 22px;
+    padding: 30px 20px;
+    text-decoration: none;
+    color: #e2e8f0;
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 14px;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+  }
+
+  .card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255,255,255,0.08), transparent);
+    transition: left 0.7s;
+  }
+
+  .card:hover::before {
+    left: 100%;
+  }
+
+  .card:hover {
+    transform: translateY(-10px) scale(1.03);
+    border-color: rgba(56, 189, 248, 0.5);
+    box-shadow: 0 22px 45px rgba(56, 189, 248, 0.25);
+  }
+
+  .card .icon {
+    width: 68px;
+    height: 68px;
+    border-radius: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.4s;
+    overflow: hidden;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
+  }
+
+  .card:hover .icon {
+    transform: rotate(-6deg) scale(1.1);
+  }
+
+  .card .icon img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+
+  .card .name {
+    font-weight: 700;
+    font-size: 1.08em;
+    letter-spacing: 0.3px;
+  }
+
+  .card .username {
+    font-size: 0.82em;
+    color: #94a3b8;
+    direction: ltr;
+    font-weight: 400;
+  }
+
+  footer {
+    margin-top: 55px;
+    padding-top: 22px;
+    border-top: 1px solid rgba(148, 163, 184, 0.15);
+    color: #64748b;
+    font-size: 0.85em;
+    font-weight: 300;
+  }
+
+  footer strong {
+    color: #38bdf8;
+    font-weight: 700;
+  }
+
+  @media (max-width: 600px) {
+    body { padding: 40px 16px; }
+    .profile-img { width: 140px; height: 140px; }
+    h1 { font-size: 1.7em; }
+    .subtitle { font-size: 0.9em; margin-bottom: 32px; }
+    .grid { grid-template-columns: repeat(2, 1fr); gap: 14px; }
+    .card { padding: 22px 12px; border-radius: 18px; }
+    .card .icon { width: 54px; height: 54px; border-radius: 14px; }
+    .card .name { font-size: 0.95em; }
+    .card .username { font-size: 0.72em; }
+  }
+</style>
+</head>
+<body>
+
+  <div class="container">
+    <!-- الصورة الشخصية بدون إطار -->
+    <img class="profile-img" src="profile.jpg" alt="أبـَو مـَهدي">
+
+    <h1>أبـَو مـَهدي</h1>
+    <p class="subtitle">🇮🇶 حساباتي على مواقع التواصل</p>
+
+    <div class="grid">
+      <a class="card telegram" href="https://t.me/xr_2n" target="_blank" rel="noopener">
+        <div class="icon">
+          <img src="https://cdn.simpleicons.org/telegram/26A5E4" alt="Telegram">
+        </div>
+        <div class="name">تليغرام</div>
+        <div class="username">@xr_2n</div>
+      </a>
+
+      <a class="card instagram" href="https://instagram.com/_quq3" target="_blank" rel="noopener">
+        <div class="icon">
+          <img src="https://cdn.simpleicons.org/instagram/E4405F" alt="Instagram">
+        </div>
+        <div class="name">إنستغرام</div>
+        <div class="username">@_quq3</div>
+      </a>
+
+      <a class="card tiktok" href="https://tiktok.com/@u_npv" target="_blank" rel="noopener">
+        <div class="icon">
+          <img src="https://cdn.simpleicons.org/tiktok/25F4EE" alt="TikTok">
+        </div>
+        <div class="name">تيك توك</div>
+        <div class="username">@u_npv</div>
+      </a>
+
+      <a class="card facebook" href="https://www.facebook.com/share/1KrskC9k4r/" target="_blank" rel="noopener">
+        <div class="icon">
+          <img src="https://cdn.simpleicons.org/facebook/1877F2" alt="Facebook">
+        </div>
+        <div class="name">فيسبوك</div>
+        <div class="username">اضغط للزيارة</div>
+      </a>
+    </div>
+
+    <footer>
+      جميع الحقوق محفوظة &copy; <strong>أبـَو مـَهدي 🇮🇶 | @xr_2n</strong>
+    </footer>
+  </div>
+
+</body>
+</html>
